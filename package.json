@@ -1,0 +1,23 @@
+{
+  "name": "pi-skill-manager",
+  "version": "0.1.0",
+  "description": "Skill manager extension for pi (the coding agent) - browse, toggle, and filter skill libraries. Depends on pi-list-picker.",
+  "type": "module",
+  "main": "./index.ts",
+  "scripts": {},
+  "keywords": [
+    "pi",
+    "pi-extension",
+    "skills",
+    "manager"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pi-list-picker": "file:../list-picker",
+    "typebox": "^1.1.0"
+  }
+}
